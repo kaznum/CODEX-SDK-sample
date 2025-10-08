@@ -6,7 +6,7 @@ TypeScript で実装された Codex SDK の CLI サンプルです。OpenAI Resp
 - `src/main.ts` で CLI を実装。`/newthread`, `/resume <id>`, `/list`, `/help`, `/exit` コマンドに対応。
 - `ThreadManager` がスレッド ID・メッセージ履歴を管理し、Codex の応答には Thread ID を含むログを出力。
 - `dotenv` で `.env` から `CODEX_API_KEY`, `CODEX_BASE_URL`, `CODEX_MODEL` を読み込み。未設定時は起動時にエラーにします（API キー必須）。
-- `@openai/codex-sdk` の `Codex` クラスで `startThread()` を呼び出し、`thread.run()` で各ターンの応答を取得（モデルは `CODEX_MODEL`。未指定なら `gpt-4o-mini`）。
+- `@openai/codex-sdk` の `Codex` クラスで `startThread()` を呼び出し、`thread.run()` で各ターンの応答を取得（モデルは `CODEX_MODEL`。未指定なら `gpt-5-codex`）。
 - TypeScript/ESM 構成。`npm run build` で `dist/` に出力し、`npm run start` でビルド済み JS を実行。
 
 ## 開発/実行方法
